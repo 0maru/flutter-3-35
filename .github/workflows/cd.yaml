@@ -33,6 +33,8 @@ jobs:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           channel: "stable"
           cache: false
+      - name: Install dependencies
+        run: flutter pub get
       - name: build android
         timeout-minutes: 10
         run: |
